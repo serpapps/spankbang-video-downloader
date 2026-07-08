@@ -1,4 +1,4 @@
-# SpankBang Downloader (Browser Extension)
+# SpankBang Video Downloader (Browser Extension)
 
 > Download supported SpankBang videos as MP4 files from watch pages in your browser.
 
@@ -12,7 +12,7 @@ SpankBang Downloader is a browser extension for users who want a more reliable w
 
 ## Links
 
-- :rocket: Get it here: [SpankBang Downloader](https://serp.ly/spankbang-video-downloader)
+- :rocket: Get it here: [SpankBang Downloader](https://serp.ly/spankbang-video-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/spankbang-video-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/spankbang-video-downloader/issues)
@@ -128,7 +128,7 @@ The extension only works on media you can already open and play in your active b
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/spankbang-video-downloader](https://serp.ly/spankbang-video-downloader)
+Start here: [https://serp.ly/spankbang-video-downloader?via=github](https://serp.ly/spankbang-video-downloader?via=github)
 
 ## Installation Instructions
 
