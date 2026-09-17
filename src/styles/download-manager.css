@@ -1,0 +1,10 @@
+/* Basic stylesheet for SpankBang Download Manager */
+#spankbang-download-manager {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#spankbang-download-manager .cancel-download-btn:hover {
+  background-color: var(--bg-darker);
+}
+#downloads-container {
+  scrollbar-width: thin;
+}
